@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "let-me-block",
+	"version": "${version}",
+	"name": "Let Me Block!",
+	"description": "Fixes the interaction when using a spear and a shield simultaneously.",
+	"authors": [
+		"Arlecine"
+	],
+	"contact": {
+		"homepage": "https://github.com/Arlecine"
+	},
+	"license": "MIT",
+	"icon": "assets/let-me-block/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.arlecine.letmeblock.LetMeBlock"
+		],
+		"client": [
+			"dev.arlecine.letmeblock.LetMeBlockClient"
+		]
+	},
+	"mixins": [
+		"let-me-block.mixins.json",
+		{
+			"config": "let-me-block.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
